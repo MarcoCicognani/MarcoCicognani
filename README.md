@@ -1,9 +1,9 @@
 ### Hi everyone <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px">
 
-I'm Marco Cicognani, an operating system developer who ended up writing the programming language too.
+I'm Marco Cicognani, an operating system developer who ended up writing his the programming language too.
 
 - 🔭 I'm working on [MeetixOS](https://meetixos.org), an operating system written from scratch, from the kernel to the desktop
-- 🌱 I'm also working on **Ken**, the safe systems programming language MeetixOS is written in
+- 🌱 I'm also working on [Ken](https://meetixos.org/#ken), the safe systems programming language MeetixOS is written in
 - 🔒 Both MeetixOS and Ken are currently private
 - 💼 Co-founder of [EyeDot S.R.L.](https://eyedotsrl.it) with Francesco Rossi, where we build [Hemera Suite](https://hemerasuite.it/)
 
