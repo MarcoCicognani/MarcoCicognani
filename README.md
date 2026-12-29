@@ -3,7 +3,7 @@
 I'm Marco Cicognani, an operating system developer who ended up writing the programming language too.
 
 - 🔭 I'm working on [MeetixOS](https://meetixos.org), an operating system written from scratch, from the kernel to the desktop
-- 🌱 In 2022 I was dreaming about a Rust-like language without the borrow checker... so I made **Ken**, and MeetixOS is written in it!
+- 🌱 I'm also working on **Ken**, the safe systems programming language MeetixOS is written in
 - 🔒 Both MeetixOS and Ken are currently private
 - 💼 Co-founder of [EyeDot S.R.L.](https://eyedotsrl.it) with Francesco Rossi, where we build [Hemera Suite](https://hemerasuite.it/)
 
